@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="./contact.css">
+    <link rel="stylesheet" href="responsive.css">
+
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left"> Ganesh's Portfolio </div>
+            <div class="right">
+                <ul>
+                    <li><a href='/'>Home</a></li>
+                    <li><a href='/'>Projects</a></li>
+                    <li><a href='/'>About</a></li>
+                    <li><a href='/'>Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contactForm">
+            <h2>Contact Me for Work/General Enquires :</h2>
+            <form class="formOne">
+                <div class="mb-3">
+                    <label for="clientName" class="form-label" >Enter Your Name</label>
+                    <input type="text" class="form-control" id="clientName" aria-describedby="emailHelp" style="max-width: 15vw; border-radius: 4px; border: 1px solid rgb(0, 0, 0); padding: 3px;" >
+                    
+                    
+                    <label for="clientEmail" class="form-label" >Email address</label>
+                    <input type="email" class="form-control" id="clientEmail" aria-describedby="emailHelp" style="max-width: 15vw; border-radius: 4px; border: 1px solid rgb(0, 0, 0); padding: 3px;" >
+                    <div id="emailHelp" class="form-text">We'll never share your email & Phone with anyone else.</div>
+                    
+                    <label for="clientPhone" class="form-label">Phone</label>
+                    <input type="phone" class="form-control" id="clientPhone" style="max-width: 15vw; border: 1px solid rgb(0, 0, 0); border-radius: 4px; padding: 3px">
+                    
+                    <label for="clientEnquires" class="form-label" >Enquires</label>
+                    <input type="text" class="form-control" id="clientEnquires" aria-describedby="emailHelp" style="max-width: 15vw; border-radius: 4px; border: 1px solid rgb(0, 0, 0); padding: 3px;" >
+                    
+                </div>
+                <div class="mb-3_form-check">
+                    <input type="checkbox" class="form-check-input" id="isClient">
+                    <label class="form-check-label" for="isClient">I want You to work on Project with me</label>
+                </div>
+                <button type="submit" id="formbtn" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>

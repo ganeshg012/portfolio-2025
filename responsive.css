@@ -1,0 +1,52 @@
+/* homepage */
+@media (max-width: 600px) {
+    nav .left {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+
+    nav .right {
+        font-size: 0.6rem;
+        padding: 10px;
+    }
+}
+
+
+@media (max-width: 1110px) {
+    .leftSection {
+        font-size: 1.7rem;
+        
+
+    }
+}
+
+
+@media (max-width: 650px) {
+    .leftSection {
+        font-size: 1.5rem;
+        
+    }
+
+}
+
+@media (max-width: 650px) {
+    .rightSection {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 400px) {
+    .leftSection {
+        font-size: 1rem;
+        
+    }
+
+    .btns button{
+        padding: 5px 15px;
+        font-size: 0.5rem;
+    }
+
+}

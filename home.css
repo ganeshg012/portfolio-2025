@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000228;
+    color: aliceblue;
+    font-family: "Poppins", sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+    background-color: #02064d;
+    width: 100%;
+}
+
+.right ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.right ul li {
+    list-style: none;
+}
+
+.right ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.right ul li a:hover {
+    color: rgb(127, 127, 243);
+    font-size: 1.02rem;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+.firstSection {
+    display: flex;
+    margin: 25px;
+    justify-content: space-around;
+    width: 90vw;
+    height: 70vh;
+    align-items: center;
+    margin: auto;
+    padding: 75px 0px;
+}
+
+.firstSection>div {
+    width: 35%;
+}
+
+.leftSection {
+    /* background-color: red; */
+    font-size: 3rem;
+}
+
+.leftSection span {
+    color: rgb(127, 127, 243);
+    /* font-size: 3rem ; */
+}
+
+.rightSection img {
+    width: 95%;
+    margin: 10px;
+
+}
+
+main hr {
+    border: 0;
+    background: rgb(127, 127, 243);
+    height: 2px;
+    margin: 34px 65px 10px 65px;
+}
+
+
+
+.btns button {
+    padding: 10px 30px;
+    border: 1px solid white;
+    background-color: #02075f;
+    color: aliceblue;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.sectionTwo{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
